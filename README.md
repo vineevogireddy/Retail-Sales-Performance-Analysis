@@ -102,7 +102,7 @@ It helps businesses understand sales performance, monitor profitability and make
 
 ## 👩‍💻 Author
 
-**Vinee**
+**Vinee Vogireddy**
 
 Data Science Student
 
