@@ -1,6 +1,6 @@
 # 📊 Retail Sales Performance Analysis
 
-🚀 **Live Dashboard:** [View Interactive Dashboard](https://retail-sales-performance-analysis-ghpilcqj6czunhrbkkuqeb.streamlit.app/)
+🚀 **Live Dashboard:** [View Interactive Dashboard](https://retail-sales-performance-analysis-stm97wafwo2vmpp4eabhtc.streamlit.app/)
 
 ## 📌 Project Overview
 
@@ -56,22 +56,22 @@ The dataset contains retail sales information, including orders, products, custo
 ## 📸 Dashboard Screenshots
 
 ### 1. Main Dashboard
-![Main Dashboard](screenshots/dashboard.png)
+![Main Dashboard](Retail-Sales-Performance-Analysis/screenshots/dashboard.png)
 
 ### 2. Sales and Profit Analysis
-![Sales Analysis](screenshots/sales-analysis.png)
+![Sales Analysis](Retail-Sales-Performance-Analysis/screenshots/sales-analysis.png)
 
 ### 3. Regional Sales Analysis
-![Regional Analysis](screenshots/regional-analysis.png)
+![Regional Analysis](Retail-Sales-Performance-Analysis/screenshots/regional-analysis.png)
 
 ### 4. Customer Analysis
-![Customer Analysis](screenshots/customer-analysis.png)
+![Customer Analysis](Retail-Sales-Performance-Analysis/screenshots/customer-analysis.png)
 
 ### 5. Discount and Shipping Analysis
-![Discount and Shipping](screenshots/discount-shipping.png)
+![Discount and Shipping](Retail-Sales-Performance-Analysis/screenshots/discount-shipping.png)
 
 ### 6. Business Insights
-![Business Insights](screenshots/business-insights.png)
+![Business Insights](Retail-Sales-Performance-Analysis/screenshots/business-insights.png)
 
 ## ⚙️ Installation and Execution
 
